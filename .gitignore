@@ -1,0 +1,22 @@
+target/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+.env
+**/reports/latest*
+
+__pycache__/
+*.pyc
+
+# Local dependencies, credentials and unpublished notes
+node_modules/
+dist/
+.venv/
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.log
+private/

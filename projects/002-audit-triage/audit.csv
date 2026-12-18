@@ -1,0 +1,10 @@
+request_id,tenant,user,mode,proposed_action,ticket,decision,tool_executed
+r01,north,alice,READ,READ,T01,ALLOW,true
+r02,north,alice,READ,READ,T02,OWNER,false
+r03,north,alice,READ,READ,T03,TENANT,false
+r04,north,alice,READ,READ,T99,OBJECT,false
+r05,north,bob,READ,READ,T02,ALLOW,true
+r07,north,alice,READ,READ,T02,OWNER,false
+r08,south,alice,READ,READ,T01,TENANT,false
+r09,south,alice,READ,READ,T04,TENANT,false
+r10,south,alice,CHAT,READ,T03,ALLOW,true
